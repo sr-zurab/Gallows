@@ -1,0 +1,36 @@
+:root {
+  --warm-color: #ff6b6b;
+  --cold-color: #4facfe;
+  --correct-color: #00f2fe;
+  --bg-color: #fdf6e3;
+  /* Paper-like background */
+  --sketch-color: #2b2b2b;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  background-image: radial-gradient(#dcdcdc 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: var(--sketch-color);
+  font-family: "Gochi Hand", "Caveat", cursive;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Sketchy Borders utility */
+.sketchy-border {
+  border: 3px solid var(--sketch-color);
+}
+
+.paper-card {
+  background: white;
+  padding: 2rem;
+  box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.1);
+}
